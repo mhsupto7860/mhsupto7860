@@ -1,5 +1,10 @@
 name: Update profile city and fish
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_profile.py"
+      - ".github/workflows/profile.yml"
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
@@ -8,6 +13,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
