@@ -1,71 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img">
-<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#102c49"/><stop offset="1" stop-color="#061321"/></linearGradient>
-<linearGradient id="fish" x2="1" y2="1"><stop stop-color="#7dffe4"/><stop offset="1" stop-color="#32a7d6"/></linearGradient></defs>
-<rect width="1100" height="300" rx="24" fill="url(#water)"/>
+<defs><linearGradient id="tank-water" x2="0" y2="1"><stop stop-color="#102c49"/><stop offset="1" stop-color="#061321"/></linearGradient>
+<linearGradient id="tank-fish" x2="1" y2="1"><stop stop-color="#9affeb"/><stop offset="1" stop-color="#32a7d6"/></linearGradient></defs>
+<rect width="1100" height="300" rx="24" fill="url(#tank-water)"/>
 <text x="32" y="42" fill="#effcff" font-size="22" font-family="sans-serif" font-weight="700">THE QUIET-DAY AQUARIUM</text>
-<text x="32" y="68" fill="#9bc2d9" font-size="13" font-family="sans-serif">360 days without contributions in the last 12 months · contribution days are left untouched</text>
+<text x="32" y="68" fill="#9bc2d9" font-size="13" font-family="sans-serif">360 quiet days in the last 12 months · only empty days become food dots</text>
 <path d="M20 248 Q180 225 350 248 T680 248 T1080 248" fill="none" stroke="#1c5672" stroke-width="3"/>
-<circle cx="45" cy="105" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="116" cy="142" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="187" cy="179" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="258" cy="106" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="329" cy="143" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="400" cy="180" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="471" cy="107" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="542" cy="144" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="613" cy="181" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="684" cy="108" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="755" cy="145" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="826" cy="182" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="897" cy="109" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="968" cy="146" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="1039" cy="183" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="100" cy="110" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="171" cy="147" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="242" cy="184" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="313" cy="111" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="384" cy="148" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="455" cy="185" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="526" cy="112" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="597" cy="149" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="668" cy="186" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="739" cy="113" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="810" cy="150" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="881" cy="187" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="952" cy="114" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="1023" cy="151" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="84" cy="188" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="155" cy="115" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="226" cy="152" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="297" cy="189" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="368" cy="116" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="439" cy="153" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="510" cy="190" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="581" cy="117" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="652" cy="154" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="723" cy="191" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="794" cy="118" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="865" cy="155" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="936" cy="192" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="1007" cy="119" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="68" cy="156" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="139" cy="193" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="210" cy="120" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="281" cy="157" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="352" cy="194" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="423" cy="121" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="494" cy="158" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="565" cy="195" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="636" cy="122" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="707" cy="159" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="778" cy="196" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="849" cy="123" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="920" cy="160" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="991" cy="197" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="52" cy="124" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="123" cy="161" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="194" cy="198" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
-<g><animateTransform attributeName="transform" type="translate" values="-90 0;1120 -10;-90 0" dur="22s" repeatCount="indefinite"/>
-<g transform="translate(0 165)"><path d="M0 0 L-34 -20 L-34 20 Z" fill="#ff9f68"/><ellipse cx="0" cy="0" rx="42" ry="23" fill="url(#fish)"/><path d="M-5 -18 Q8 -38 20 -18" fill="none" stroke="#d5fff7" stroke-width="3"/><circle cx="22" cy="-6" r="4" fill="#071321"/><circle cx="23" cy="-7" r="1.4" fill="#fff"/></g></g>
-<text x="32" y="280" fill="#9bc2d9" font-size="11" font-family="sans-serif">Gold dots mark quiet days; the fish glides through the tank.</text>
+<circle cx="45.0" cy="105.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="56.1" cy="148.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="67.3" cy="191.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="78.4" cy="129.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="89.5" cy="172.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="100.6" cy="110.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="111.8" cy="153.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="122.9" cy="196.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="134.0" cy="134.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="145.2" cy="177.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="156.3" cy="115.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="167.4" cy="158.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="178.6" cy="201.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="189.7" cy="139.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="200.8" cy="182.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="211.9" cy="120.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="223.1" cy="163.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="234.2" cy="206.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="245.3" cy="144.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="256.5" cy="187.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="267.6" cy="125.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="278.7" cy="168.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="289.8" cy="106.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="301.0" cy="149.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="312.1" cy="192.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="323.2" cy="130.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="334.4" cy="173.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="345.5" cy="111.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="356.6" cy="154.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="367.8" cy="197.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="378.9" cy="135.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="390.0" cy="178.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="401.1" cy="116.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="412.3" cy="159.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="423.4" cy="202.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="434.5" cy="140.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="445.7" cy="183.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="456.8" cy="121.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="467.9" cy="164.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="479.0" cy="207.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="490.2" cy="145.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="501.3" cy="188.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="512.4" cy="126.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="523.6" cy="169.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="534.7" cy="107.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="545.8" cy="150.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="557.0" cy="193.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="568.1" cy="131.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="579.2" cy="174.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="590.3" cy="112.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="601.5" cy="155.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="612.6" cy="198.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="623.7" cy="136.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="634.9" cy="179.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="646.0" cy="117.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="657.1" cy="160.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="668.3" cy="203.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="679.4" cy="141.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="690.5" cy="184.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="701.6" cy="122.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="712.8" cy="165.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="723.9" cy="208.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="735.0" cy="146.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="746.2" cy="189.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="757.3" cy="127.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="768.4" cy="170.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="779.5" cy="108.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="790.7" cy="151.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="801.8" cy="194.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="812.9" cy="132.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="824.1" cy="175.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="835.2" cy="113.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="846.3" cy="156.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="857.5" cy="199.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="868.6" cy="137.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="879.7" cy="180.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="890.8" cy="118.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="902.0" cy="161.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="913.1" cy="204.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="924.2" cy="142.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="935.4" cy="185.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="946.5" cy="123.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="957.6" cy="166.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="968.7" cy="209.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="979.9" cy="147.0" r="3.5" fill="#ffd166"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<g><animateMotion dur="34s" repeatCount="indefinite" rotate="0" path="M 45.0 105.0 L 56.1 148.0 L 67.3 191.0 L 78.4 129.0 L 89.5 172.0 L 100.6 110.0 L 111.8 153.0 L 122.9 196.0 L 134.0 134.0 L 145.2 177.0 L 156.3 115.0 L 167.4 158.0 L 178.6 201.0 L 189.7 139.0 L 200.8 182.0 L 211.9 120.0 L 223.1 163.0 L 234.2 206.0 L 245.3 144.0 L 256.5 187.0 L 267.6 125.0 L 278.7 168.0 L 289.8 106.0 L 301.0 149.0 L 312.1 192.0 L 323.2 130.0 L 334.4 173.0 L 345.5 111.0 L 356.6 154.0 L 367.8 197.0 L 378.9 135.0 L 390.0 178.0 L 401.1 116.0 L 412.3 159.0 L 423.4 202.0 L 434.5 140.0 L 445.7 183.0 L 456.8 121.0 L 467.9 164.0 L 479.0 207.0 L 490.2 145.0 L 501.3 188.0 L 512.4 126.0 L 523.6 169.0 L 534.7 107.0 L 545.8 150.0 L 557.0 193.0 L 568.1 131.0 L 579.2 174.0 L 590.3 112.0 L 601.5 155.0 L 612.6 198.0 L 623.7 136.0 L 634.9 179.0 L 646.0 117.0 L 657.1 160.0 L 668.3 203.0 L 679.4 141.0 L 690.5 184.0 L 701.6 122.0 L 712.8 165.0 L 723.9 208.0 L 735.0 146.0 L 746.2 189.0 L 757.3 127.0 L 768.4 170.0 L 779.5 108.0 L 790.7 151.0 L 801.8 194.0 L 812.9 132.0 L 824.1 175.0 L 835.2 113.0 L 846.3 156.0 L 857.5 199.0 L 868.6 137.0 L 879.7 180.0 L 890.8 118.0 L 902.0 161.0 L 913.1 204.0 L 924.2 142.0 L 935.4 185.0 L 946.5 123.0 L 957.6 166.0 L 968.7 209.0 L 979.9 147.0"/><g transform="translate(0 0)"><path d="M0 0 L-34 -20 L-34 20 Z" fill="#ff9f68"/><ellipse cx="0" cy="0" rx="42" ry="23" fill="url(#tank-fish)"/><path d="M-5 -18 Q8 -38 20 -18" fill="none" stroke="#d5fff7" stroke-width="3"/><circle cx="22" cy="-6" r="4" fill="#071321"/><circle cx="23" cy="-7" r="1.4" fill="#fff"/></g></g>
+<text x="32" y="280" fill="#9bc2d9" font-size="11" font-family="sans-serif">The fish follows only zero-contribution days; active days are left untouched.</text>
 </svg>
