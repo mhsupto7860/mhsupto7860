@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build the profile's contribution city and quiet-day aquarium from GitHub GraphQL."""
+"""Generate the profile's contribution city and quiet-day aquarium from GitHub GraphQL."""
 import json
 import os
 import urllib.request
 from collections import Counter
+from datetime import date
 
 USER = os.environ.get("GITHUB_USER", "mhsupto7860")
 TOKEN = os.environ["GITHUB_TOKEN"]
@@ -20,7 +21,6 @@ query($login: String!) {
         weeks { contributionDays { date contributionCount } }
       }
     }
-    followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
       nodes {
@@ -52,93 +52,127 @@ def fetch_data():
         raise RuntimeError("GitHub GraphQL error: " + str(payload.get("errors", "user not found")))
     return payload["data"]["user"]
 
-def svg_text(value):
+def esc(value):
     return (str(value).replace("&", "&amp;").replace("<", "&lt;")
             .replace(">", "&gt;").replace('"', "&quot;"))
 
+def best_streak(days):
+    best = current = 0
+    previous = None
+    for item in days:
+        day = date.fromisoformat(item["date"])
+        if item["contributionCount"] > 0:
+            current = current + 1 if previous and (day - previous).days == 1 else 1
+            best = max(best, current)
+        else:
+            current = 0
+        previous = day
+    return best
+
 def build_city(user, days):
     calendar = user["contributionsCollection"]["contributionCalendar"]
-    contributions = calendar["totalContributions"]
-    repos = user["repositories"]
-    stars = sum(r["stargazerCount"] for r in repos["nodes"])
-    forks = sum(r["forkCount"] for r in repos["nodes"])
     cc = user["contributionsCollection"]
+    repos = user["repositories"]
+    stars = sum(repo["stargazerCount"] for repo in repos["nodes"])
+    forks = sum(repo["forkCount"] for repo in repos["nodes"])
     languages = Counter()
     for repo in repos["nodes"]:
-        for lang in repo["languages"]["nodes"]:
-            languages[lang["name"]] += 1
+        for language in repo["languages"]["nodes"]:
+            languages[language["name"]] += 1
     top = ", ".join(name for name, _ in languages.most_common(4)) or "Not available"
-
-    out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img">',
-        '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b35"/><stop offset="1" stop-color="#06101e"/></linearGradient>',
-        '<linearGradient id="front" x2="0" y2="1"><stop stop-color="#5fffe0"/><stop offset="1" stop-color="#2576bb"/></linearGradient>',
-        '<linearGradient id="side" x2="0" y2="1"><stop stop-color="#238eaa"/><stop offset="1" stop-color="#12345e"/></linearGradient>',
-        '<linearGradient id="roof" x2="1" y2="1"><stop stop-color="#a2fff0"/><stop offset="1" stop-color="#3987d8"/></linearGradient></defs>',
-        '<rect width="1100" height="430" rx="24" fill="url(#bg)"/>',
-        '<text x="34" y="43" fill="#effcff" font-size="23" font-family="sans-serif" font-weight="700">CONTRIBUTION CITY</text>',
-        '<text x="34" y="68" fill="#91b4ce" font-size="13" font-family="sans-serif">A living skyline · each building is one day from the last 12 months</text>',
-        f'<text x="34" y="105" fill="#5fffe0" font-size="23" font-family="sans-serif" font-weight="700">{contributions:,}</text>',
-        '<text x="34" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">CONTRIBUTIONS</text>',
-        f'<text x="210" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{cc["totalCommitContributions"]:,}</text>',
-        '<text x="210" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">COMMITS</text>',
-        f'<text x="350" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{cc["totalPullRequestContributions"]:,}</text>',
-        '<text x="350" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">PULL REQUESTS</text>',
-        f'<text x="540" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{stars:,}</text>',
-        '<text x="540" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">STARS</text>',
-        f'<text x="665" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{forks:,}</text>',
-        '<text x="665" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">FORKS</text>',
-        f'<text x="785" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{repos["totalCount"]:,}</text>',
-        '<text x="785" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">PUBLIC REPOS</text>',
-        f'<text x="925" y="105" fill="#effcff" font-size="21" font-family="sans-serif">{user["followers"]["totalCount"]:,}</text>',
-        '<text x="925" y="123" fill="#91b4ce" font-size="10" font-family="sans-serif">FOLLOWERS</text>',
-        '<path d="M25 370 L550 185 L1075 370 L550 414 Z" fill="#102c47" stroke="#27516d" stroke-width="1"/>',
+    streak = best_streak(days)
+    metrics = [
+        ("COMMITS", cc["totalCommitContributions"]),
+        ("PULL REQUESTS", cc["totalPullRequestContributions"]),
+        ("STARS", stars),
+        ("FORKS", forks),
+        ("PUBLIC REPOS", repos["totalCount"]),
+        ("BEST STREAK", f"{streak} days"),
     ]
-
-    # Isometric skyline. Height is proportional to daily contribution count.
+    out = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" role="img">',
+        '<defs>',
+        '<linearGradient id="city-bg" x2="1" y2="1"><stop stop-color="#111b35"/><stop offset="1" stop-color="#06101e"/></linearGradient>',
+        '<linearGradient id="city-front" x2="0" y2="1"><stop stop-color="#75ffe3"/><stop offset="1" stop-color="#2576bb"/></linearGradient>',
+        '<linearGradient id="city-side" x2="0" y2="1"><stop stop-color="#238eaa"/><stop offset="1" stop-color="#12345e"/></linearGradient>',
+        '<linearGradient id="city-roof" x2="1" y2="1"><stop stop-color="#c0fff3"/><stop offset="1" stop-color="#3987d8"/></linearGradient>',
+        '</defs>',
+        '<rect width="1100" height="450" rx="24" fill="url(#city-bg)"/>',
+        '<text x="36" y="43" fill="#effcff" font-size="23" font-family="sans-serif" font-weight="700">CONTRIBUTION CITY</text>',
+        '<text x="36" y="68" fill="#91b4ce" font-size="13" font-family="sans-serif">One building per day · last 12 months · taller means more contributions</text>',
+        f'<text x="36" y="119" fill="#75ffe3" font-size="34" font-family="sans-serif" font-weight="700">{calendar["totalContributions"]:,}</text>',
+        '<text x="38" y="139" fill="#91b4ce" font-size="10" font-family="sans-serif" letter-spacing="1.5">TOTAL CONTRIBUTIONS</text>',
+    ]
+    x_positions = [250, 395, 555, 680, 805, 950]
+    for (label, value), x in zip(metrics, x_positions):
+        out.append(f'<text x="{x}" y="113" fill="#effcff" font-size="20" font-family="sans-serif" font-weight="700">{esc(value)}</text>')
+        out.append(f'<text x="{x}" y="133" fill="#91b4ce" font-size="9" font-family="sans-serif" letter-spacing=".8">{label}</text>')
+    out.append('<path d="M25 382 L550 205 L1075 382 L550 430 Z" fill="#102c47" stroke="#27516d" stroke-width="1"/>')
     recent = days[-364:]
-    for i, day in enumerate(recent):
+    for i, item in enumerate(recent):
         col, row = i % 52, i // 52
-        x = 60 + col * 18 + row * 9
-        y = 335 - row * 17 - col * 3.1
-        count = day["contributionCount"]
-        height = 5 + min(count, 12) * 4
-        width = 10
-        top_y = y - height
-        opacity = 0.30 + min(count, 10) * 0.065
+        x = 65 + col * 18 + row * 8
+        ground = 355 - row * 13 - col * 1.05
+        count = item["contributionCount"]
+        height = 5 + min(count, 12) * 2.7
+        top_y = ground - height
+        opacity = 0.28 + min(count, 10) * 0.065
         out.append(
             f'<g opacity="{opacity:.2f}">'
-            f'<path d="M{x} {top_y} l{width} -5 l0 {height} l-{width} 5 Z" fill="url(#front)"/>'
-            f'<path d="M{x+width} {top_y-5} l8 4 l0 {height} l-8 -4 Z" fill="url(#side)"/>'
-            f'<path d="M{x} {top_y} l8 -5 l10 4 l-8 5 Z" fill="url(#roof)"/>'
-            f'<animate attributeName="opacity" values="{max(.18, opacity-.12):.2f};{min(1, opacity+.18):.2f};{max(.18, opacity-.12):.2f}" dur="{3+i%5}s" repeatCount="indefinite"/>'
+            f'<path d="M{x} {top_y:.1f} l10 -5 l0 {height:.1f} l-10 5 Z" fill="url(#city-front)"/>'
+            f'<path d="M{x+10} {top_y-5:.1f} l8 4 l0 {height:.1f} l-8 -4 Z" fill="url(#city-side)"/>'
+            f'<path d="M{x} {top_y:.1f} l8 -5 l10 4 l-8 5 Z" fill="url(#city-roof)"/>'
+            f'<animate attributeName="opacity" values="{max(.18, opacity-.10):.2f};{min(1, opacity+.14):.2f};{max(.18, opacity-.10):.2f}" dur="{4+i%5}s" repeatCount="indefinite"/>'
             '</g>'
         )
-    out.append(f'<text x="34" y="397" fill="#91b4ce" font-size="11" font-family="sans-serif">Top languages across public repositories: {svg_text(top)}</text>')
+    out.append(f'<text x="36" y="423" fill="#91b4ce" font-size="11" font-family="sans-serif">Top languages in public repositories: {esc(top)}</text>')
     out.append('</svg>')
     return "\n".join(out)
 
 def build_fish(days):
-    empty = [d for d in days[-364:] if d["contributionCount"] == 0]
+    recent = days[-364:]
+    quiet = [(i, item) for i, item in enumerate(recent) if item["contributionCount"] == 0]
+    points = []
+    for index, _ in quiet:
+        x = 45 + (index / max(1, len(recent)-1)) * 1010
+        y = 105 + ((index * 37) % 105)
+        points.append((x, y))
     out = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img">',
-        '<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#102c49"/><stop offset="1" stop-color="#061321"/></linearGradient>',
-        '<linearGradient id="fish" x2="1" y2="1"><stop stop-color="#7dffe4"/><stop offset="1" stop-color="#32a7d6"/></linearGradient></defs>',
-        '<rect width="1100" height="300" rx="24" fill="url(#water)"/>',
+        '<defs><linearGradient id="tank-water" x2="0" y2="1"><stop stop-color="#102c49"/><stop offset="1" stop-color="#061321"/></linearGradient>',
+        '<linearGradient id="tank-fish" x2="1" y2="1"><stop stop-color="#9affeb"/><stop offset="1" stop-color="#32a7d6"/></linearGradient></defs>',
+        '<rect width="1100" height="300" rx="24" fill="url(#tank-water)"/>',
         '<text x="32" y="42" fill="#effcff" font-size="22" font-family="sans-serif" font-weight="700">THE QUIET-DAY AQUARIUM</text>',
-        f'<text x="32" y="68" fill="#9bc2d9" font-size="13" font-family="sans-serif">{len(empty)} days without contributions in the last 12 months · contribution days are left untouched</text>',
+        f'<text x="32" y="68" fill="#9bc2d9" font-size="13" font-family="sans-serif">{len(quiet)} quiet days in the last 12 months · only empty days become food dots</text>',
         '<path d="M20 248 Q180 225 350 248 T680 248 T1080 248" fill="none" stroke="#1c5672" stroke-width="3"/>',
     ]
-    for i, day in enumerate(empty[:60]):
-        x = 45 + (i * 71) % 1010
-        y = 105 + (i * 37) % 110
-        out.append(f'<circle cx="{x}" cy="{y}" r="3.5" fill="#ffd166" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="{2+i%4}s" repeatCount="indefinite"/></circle>')
-    out += [
-        '<g><animateTransform attributeName="transform" type="translate" values="-90 0;1120 -10;-90 0" dur="22s" repeatCount="indefinite"/>',
-        '<g transform="translate(0 165)"><path d="M0 0 L-34 -20 L-34 20 Z" fill="#ff9f68"/><ellipse cx="0" cy="0" rx="42" ry="23" fill="url(#fish)"/><path d="M-5 -18 Q8 -38 20 -18" fill="none" stroke="#d5fff7" stroke-width="3"/><circle cx="22" cy="-6" r="4" fill="#071321"/><circle cx="23" cy="-7" r="1.4" fill="#fff"/></g></g>',
-        '<text x="32" y="280" fill="#9bc2d9" font-size="11" font-family="sans-serif">Gold dots mark quiet days; the fish glides through the tank.</text>',
-        '</svg>',
-    ]
+    # Every food dot maps to an actual zero-contribution day; cap visual density only.
+    stride = max(1, len(points) // 85)
+    visible = points[::stride][:85]
+    for i, (x, y) in enumerate(visible):
+        out.append(
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="#ffd166">'
+            f'<animate attributeName="opacity" values="1;.25;1" dur="{2+i%4}s" repeatCount="indefinite"/>'
+            '</circle>'
+        )
+    if len(points) > 0:
+        # Fish follows a route built only from quiet-day coordinates.
+        route_points = points[::stride][:85]
+        if len(route_points) == 1:
+            route_points = route_points * 2
+        path = "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in route_points)
+        out.append(
+            '<g><animateMotion dur="34s" repeatCount="indefinite" rotate="0" '
+            f'path="{path}"/>'
+            '<g transform="translate(0 0)"><path d="M0 0 L-34 -20 L-34 20 Z" fill="#ff9f68"/>'
+            '<ellipse cx="0" cy="0" rx="42" ry="23" fill="url(#tank-fish)"/>'
+            '<path d="M-5 -18 Q8 -38 20 -18" fill="none" stroke="#d5fff7" stroke-width="3"/>'
+            '<circle cx="22" cy="-6" r="4" fill="#071321"/><circle cx="23" cy="-7" r="1.4" fill="#fff"/></g></g>'
+        )
+    else:
+        out.append('<text x="550" y="160" fill="#9bc2d9" font-size="16" font-family="sans-serif" text-anchor="middle">No quiet days to swim through — keep building!</text>')
+    out.append('<text x="32" y="280" fill="#9bc2d9" font-size="11" font-family="sans-serif">The fish follows only zero-contribution days; active days are left untouched.</text>')
+    out.append('</svg>')
     return "\n".join(out)
 
 def main():
@@ -146,11 +180,11 @@ def main():
     calendar = user["contributionsCollection"]["contributionCalendar"]
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
     os.makedirs("assets", exist_ok=True)
-    with open("assets/contribution-city.svg", "w", encoding="utf-8") as f:
-        f.write(build_city(user, days))
-    with open("assets/fish-tank.svg", "w", encoding="utf-8") as f:
-        f.write(build_fish(days))
-    print(f"Generated profile visuals for {USER}: {calendar['totalContributions']} contributions")
+    with open("assets/contribution-city.svg", "w", encoding="utf-8") as file:
+        file.write(build_city(user, days))
+    with open("assets/fish-tank.svg", "w", encoding="utf-8") as file:
+        file.write(build_fish(days))
+    print(f"Generated visuals for {USER}: {calendar['totalContributions']} contributions")
 
 if __name__ == "__main__":
     main()
