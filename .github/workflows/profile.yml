@@ -31,5 +31,6 @@ jobs:
           git add assets/*.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update contribution city and aquarium"
+            git pull --rebase origin main
             git push
           fi
