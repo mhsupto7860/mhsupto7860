@@ -2,42 +2,29 @@
 
 <img src="assets/hero.svg" alt="MH SUPTO — animated profile banner" width="100%" />
 
-### Building useful products • Exploring AI • Open source
+### Building useful products · Exploring AI · Open source
 
-[![GitHub](https://img.shields.io/badge/GitHub-mhsupto7860-181717?style=for-the-badge&logo=github)](https://github.com/mhsupto7860)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-2563eb?style=for-the-badge&logo=github)](https://github.com/mhsupto7860?tab=repositories)
+[GitHub Profile](https://github.com/mhsupto7860) · [Explore Repositories](https://github.com/mhsupto7860?tab=repositories)
 
 </div>
 
 ---
 
-## 👋 About
+## 👋 About Me
 
-I build practical, user-focused tools and enjoy exploring the intersection of software development and AI. My projects span web utilities, content extraction, image editing, personal productivity, and AI-assisted developer workflows.
+I build practical, user-focused tools and explore how software development and AI can solve everyday problems. My projects span web utilities, content extraction, image editing, personal productivity, and AI-assisted developer workflows.
 
-- 🛠️ Interested in building useful, accessible software.
+- 🛠️ Building useful and accessible software.
 - 🤖 Exploring practical applications of AI.
-- 🌱 Focused on learning, shipping, and improving through open source.
+- 🌱 Learning, shipping, and improving through open source.
 
 ## 🧰 Tech Stack & Tools
 
 **JavaScript** · **Python** · **HTML5** · **CSS3** · **GitHub Actions** · **AI tools**
 
-## 🌌 Contribution City
-
-<p align="center">
-  <img src="assets/contribution-city.svg" alt="Animated isometric contribution city with GitHub statistics" width="100%" />
-</p>
-
-## 🐟 The Quiet-Day Aquarium
-
-<p align="center">
-  <img src="assets/fish-tank.svg" alt="Animated aquarium representing days without contributions" width="100%" />
-</p>
-
 ## 🚀 Featured Projects
 
-| Project | Highlights |
+| Project | What it does |
 |---|---|
 | [SpeedCheck BD](https://github.com/mhsupto7860/speedcheck-bd) | Privacy-minded internet speed test built for Bangladesh. |
 | [LLM Scraper](https://github.com/mhsupto7860/llm-scraper) | Extracts public webpages into Markdown, JSON, or text. |
@@ -46,12 +33,26 @@ I build practical, user-focused tools and enjoy exploring the intersection of so
 | [SupTo AI Reviewer](https://github.com/mhsupto7860/SupTo-AI-Reviewer) | AI-powered GitHub pull request review bot. |
 | [Awesome Free AI Tools](https://github.com/mhsupto7860/awesome-free-ai-tools) | A curated directory of free AI tools. |
 
-## 📊 GitHub at a Glance
+## 🌌 Contribution City
 
 <p align="center">
-  <a href="https://github.com/mhsupto7860?tab=repositories">Browse all repositories</a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/mhsupto7860">View GitHub profile</a>
+  <img src="assets/contribution-city.svg" alt="Animated contribution city with contribution totals, commits, pull requests, stars, forks, public repositories, best streak, and top languages" width="100%" />
+</p>
+
+## 🐟 Quiet-Day Aquarium
+
+<p align="center">
+  <img src="assets/fish-tank.svg" alt="Animated aquarium where the fish follows zero-contribution days" width="100%" />
+</p>
+
+## 🔎 Explore
+
+<p align="center">
+  <a href="https://github.com/mhsupto7860?tab=repositories">All repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mhsupto7860?tab=stars">Starred projects</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mhsupto7860">GitHub profile</a>
 </p>
 
 ---
