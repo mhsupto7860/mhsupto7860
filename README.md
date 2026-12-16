@@ -1,12 +1,8 @@
 <div align="center">
 
-# ✦ MH SUPTO
+<img src="assets/hero.svg" alt="MH SUPTO — animated profile banner" width="100%" />
 
-### Building useful tools · Exploring AI · Open source
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=35D0BA&center=true&vCenter=true&width=600&lines=Developer+%7C+Builder+%7C+Learner;Turning+ideas+into+useful+tools;Exploring+AI+and+open+source" alt="Typing introduction" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-mhsupto7860-111827?style=for-the-badge&logo=github)](https://github.com/mhsupto7860)
+[GitHub Profile](https://github.com/mhsupto7860) · [Repositories](https://github.com/mhsupto7860?tab=repositories)
 
 </div>
 
@@ -15,13 +11,13 @@
 ## 🌌 Contribution City
 
 <p align="center">
-  <img src="assets/contribution-city.svg" alt="Animated 3D contribution city" width="100%" />
+  <img src="assets/contribution-city.svg" alt="Animated isometric contribution city with GitHub statistics" width="100%" />
 </p>
 
 ## 🐟 The Quiet-Day Aquarium
 
 <p align="center">
-  <img src="assets/fish-tank.svg" alt="Fish tank representing quiet contribution days" width="100%" />
+  <img src="assets/fish-tank.svg" alt="Animated aquarium representing days without contributions" width="100%" />
 </p>
 
 ## 🚀 Featured Projects
@@ -37,14 +33,7 @@
 
 ## 🧰 Toolbox
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript" />
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python" />
-  <img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3" />
-  <img src="https://img.shields.io/badge/AI-111827?style=flat-square&logo=openai" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions" />
-</p>
+**JavaScript** · **Python** · **HTML** · **CSS** · **AI tools** · **GitHub Actions**
 
 ---
 
