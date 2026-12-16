@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate the profile's contribution city and quiet-day aquarium from GitHub GraphQL."""
+# All generated visuals are local SVG assets embedded by README.md.
 import json
 import os
 import urllib.request
