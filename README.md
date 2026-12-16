@@ -21,14 +21,7 @@ I build practical, user-focused tools and enjoy exploring the intersection of so
 
 ## 🧰 Tech Stack & Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=fff" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/AI_Tools-6B5B95?style=for-the-badge&logo=openai&logoColor=fff" alt="AI tools" />
-</p>
+**JavaScript** · **Python** · **HTML5** · **CSS3** · **GitHub Actions** · **AI tools**
 
 ## 🌌 Contribution City
 
